@@ -7,13 +7,13 @@
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### Study Planner
-![Study Planner](screenshots/planner.png)
+![Study Planner](screenshots/Planner.png)
 
 ### Task Management
-![Tasks](screenshots/tasks.png)
+![Tasks](screenshots/Tasks.png)
 
 ## Features
 
