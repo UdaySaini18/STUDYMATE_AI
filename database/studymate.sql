@@ -1,0 +1,26 @@
+
+CREATE DATABASE IF NOT EXISTS studymate_ai;
+
+USE studymate_ai;
+
+CREATE TABLE IF NOT EXISTS study_plans (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    subjects TEXT NOT NULL,
+    study_hours INT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS study_tasks (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    task_name VARCHAR(255) NOT NULL,
+    is_completed BOOLEAN DEFAULT FALSE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS study_progress (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    completed_tasks INT DEFAULT 0,
+    total_tasks INT DEFAULT 0,
+    progress_percentage DECIMAL(5,2) DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

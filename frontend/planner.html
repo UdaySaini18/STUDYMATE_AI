@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner - StudyMate AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Study Planner</h1>
+        <p>Step 1 - Create Your Study Plan</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Create Your Timetable</h2>
+            <p>Enter your subjects separated by commas.</p>
+
+            <input type="text" id="subjects" placeholder="Python, SQL, Maths">
+
+            <input type="number" id="hours" min="1" placeholder="Available study hours">
+
+            <button onclick="generatePlan()">Generate Study Plan</button>
+
+            <div id="result"></div>
+
+            <button id="submitPlan" onclick="submitPlan()" style="display:none;">
+                Submit & Continue
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 StudyMate AI</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

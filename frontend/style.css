@@ -1,0 +1,240 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f5ff;
+    color: #25264b;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, #312e81, #6366f1, #9333ea);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+    border-radius: 0 0 30px 30px;
+}
+
+header h1 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+header p {
+    margin-top: 12px;
+    color: #e0e7ff;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4338ca;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #9333ea;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+section {
+    background: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(49,46,129,0.07);
+    border: 1px solid #e9eaff;
+}
+
+section h2 {
+    color: #4338ca;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+section p {
+    margin: 12px 0;
+    line-height: 1.8;
+    color: #64748b;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(49,46,129,0.07);
+    border: 1px solid #e9eaff;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h2 {
+    color: #4338ca;
+    margin-bottom: 12px;
+}
+
+button {
+    background: linear-gradient(120deg, #4f46e5, #9333ea);
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 18px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    padding: 14px;
+    margin: 16px auto;
+    border: 2px solid #e0e7ff;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    background: #fafaff;
+}
+
+input:focus, select:focus {
+    border-color: #6366f1;
+}
+
+#result, #progressResult, #suggestionResult, #finalSummary {
+    margin-top: 22px;
+    padding: 20px;
+    line-height: 2;
+    color: #4338ca;
+    background: #f5f3ff;
+    border-radius: 12px;
+}
+
+#taskList {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#taskList li {
+    background: #f5f3ff;
+    padding: 14px;
+    margin: 10px auto;
+    border-radius: 10px;
+    max-width: 650px;
+    color: #3730a3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#taskList button {
+    margin: 0;
+    padding: 8px 14px;
+}
+
+.developer-info {
+    position: fixed;
+    right: 20px;
+    bottom: 85px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+    padding: 14px 18px;
+    background: white;
+    color: #312e81;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(49,46,129,0.12);
+    font-size: 12px;
+}
+
+.developer-info span {
+    color: #64748b;
+}
+
+footer {
+    background: #24215f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: #e0e7ff;
+}
+
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    section {
+        padding: 25px 16px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    .developer-info {
+        position: static;
+        width: fit-content;
+        margin: 20px 15px 20px auto;
+    }
+}

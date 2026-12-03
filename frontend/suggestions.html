@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Suggestions - StudyMate AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🤖 AI Study Suggestions</h1>
+        <p>Step 4 - Improve Your Learning</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Your Personalized Suggestions</h2>
+            <p>Based on your study plan and task progress.</p>
+
+            <div id="suggestionResult"></div>
+
+            <button onclick="finishStudy()">Finish & View Summary</button>
+        </section>
+
+        <section id="finalSummary" style="display:none;">
+            <h2>🎓 Your Study Summary</h2>
+            <div id="summaryContent"></div>
+            <button onclick="location.href='index.html'">Back to Home</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 StudyMate AI</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
